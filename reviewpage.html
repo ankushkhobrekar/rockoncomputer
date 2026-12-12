@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review Rock On Enterprises</title>
+<meta name="claude:search" content="A short review helper page for a laptop repair and sales shop. A customer taps what they used and what they liked, gets a ready-made review they can edit, then copies it and opens the shop’s Google review page. Similar to GetReviews style review links.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#14161c;--muted:#6a7080;--line:#dde0ea;--accent:#2563eb;--chip:#eef1f8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d12;--card:#151821;--text:#f2f4f8;--muted:#9aa1b2;--line:#2a2f3d;--accent:#3b82f6;--chip:#1d2130}}
+:root[data-theme="dark"]{--bg:#0b0d12;--card:#151821;--text:#f2f4f8;--muted:#9aa1b2;--line:#2a2f3d;--accent:#3b82f6;--chip:#1d2130}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+main{max-width:480px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:22px;margin:8px 0 2px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+h2{font-size:15px;margin:0 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--text);padding:9px 13px;border-radius:999px;font-size:14px;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+textarea{width:100%;min-height:130px;border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--bg);color:var(--text);font:inherit;font-size:15px;resize:vertical}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.link{background:none;border:0;color:var(--accent);font-size:14px;cursor:pointer;padding:6px 0}
+.btn{display:block;width:100%;border:0;border-radius:14px;background:var(--accent);color:#fff;font-size:17px;font-weight:600;padding:15px;cursor:pointer}
+.head{text-align:center;padding:14px 0 18px}
+.logo{width:76px;height:76px;margin:0 auto 10px;display:block}
+.stars{color:#f5a524;letter-spacing:3px;font-size:18px;margin-top:6px}
+.head h1{margin:6px 0 2px}
+.foot{text-align:center;color:var(--muted);font-size:12px;margin-top:22px}
+.hint{color:var(--muted);font-size:13px;text-align:center;margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+<svg class="logo" viewBox="0 0 80 80" role="img" aria-label="Rock On Enterprises logo"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs><rect width="80" height="80" rx="20" fill="url(#g)"/><text x="40" y="56" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="46" font-weight="800" fill="#fff">R</text><rect x="16" y="64" width="48" height="4" rx="2" fill="#fff" opacity=".85"/></svg>
+<h1>Rock On Enterprises</h1>
+<p class="sub" style="margin:0">Laptop Repair · Sales · Accessories</p>
+<p class="sub" style="margin:2px 0 0">Kanjurmarg East, Mumbai</p>
+<div class="stars" aria-hidden="true">★★★★★</div>
+</div>
+<p class="sub" style="text-align:center">Thanks for visiting us! A quick review helps a lot.</p>
+
+<div class="card">
+<h2>1. What did you come for?</h2>
+<div class="chips" id="svc"></div>
+</div>
+
+<div class="card">
+<h2>2. What did you like? (pick any)</h2>
+<div class="chips" id="qual"></div>
+</div>
+
+<div class="card">
+<h2>3. Your review</h2>
+<textarea id="txt" aria-label="Your review"></textarea>
+<div class="row"><span class="hint" style="margin:0">Edit any word to make it yours.</span><button class="link" id="again">↻ Show another</button></div>
+</div>
+
+<button class="btn" id="go">Copy and open Google</button>
+<p class="hint" id="msg">On Google, choose your stars, paste, and tap Post.</p>
+<p class="foot">© Rock On Enterprises, Kanjurmarg East, Mumbai</p>
+</main>
+
+<script>
+var LINK="https://g.page/r/CW6M5kgcZt6BEBE/review";
+var SVC={
+ repair:{label:"Laptop repair",o:["Got my laptop repaired at Rock On Enterprises.","Visited Rock On Enterprises for a laptop repair.","My laptop had a problem and I got it fixed here."]},
+ buy:{label:"Bought a laptop / desktop",o:["Bought a laptop from Rock On Enterprises.","Purchased a computer from Rock On Enterprises.","Went to Rock On Enterprises to buy a laptop."]},
+ acc:{label:"Accessories",o:["Bought accessories from Rock On Enterprises.","Picked up computer accessories at Rock On Enterprises.","Visited Rock On Enterprises for laptop accessories."]},
+ upg:{label:"Upgrade (RAM / SSD)",o:["Got my laptop upgraded at Rock On Enterprises.","Came here to upgrade my laptop’s RAM and storage.","Had my system upgraded at Rock On Enterprises."]},
+ scr:{label:"Screen / battery",o:["Got my laptop screen or battery replaced at Rock On Enterprises.","Had a screen and battery issue fixed at Rock On Enterprises.","Visited Rock On Enterprises for a laptop part replacement."]}
+};
+var QUAL={
+ fast:{label:"Fast service",s:["The work was done quickly.","Very quick turnaround.","Service was fast and on time."]},
+ price:{label:"Fair prices",s:["Prices were fair and honest.","Pricing was reasonable with no hidden charges.","Good value for the money."]},
+ staff:{label:"Friendly staff",s:["The staff is friendly and helpful.","Polite and welcoming staff.","The team was very approachable."]},
+ explain:{label:"Explained the problem",s:["They explained the problem clearly.","They told me exactly what was wrong and what it would cost.","Everything was explained in simple words."]},
+ skill:{label:"Skilled technician",s:["The technician really knows his work.","Clearly skilled and experienced.","Professional and knowledgeable work."]},
+ parts:{label:"Genuine quality parts",s:["Good quality parts were used.","Genuine parts and neat work.","The quality of work is very good."]}
+};
+var END=["Highly recommended!","I will definitely come back.","Would recommend to anyone in the area.","Thank you, Rock On Enterprises!"];
+var svc=null,qual={};
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function chips(id,obj,multi){
+ var box=document.getElementById(id);
+ Object.keys(obj).forEach(function(k){
+  var b=document.createElement("button");b.className="chip";b.textContent=obj[k].label;
+  b.onclick=function(){
+   if(multi){qual[k]=!qual[k];b.classList.toggle("on",qual[k])}
+   else{svc=k;[].forEach.call(box.children,function(c){c.classList.remove("on")});b.classList.add("on")}
+   gen();
+  };
+  box.appendChild(b);
+ });
+}
+function gen(){
+ var parts=[];
+ var key=svc||"repair";
+ parts.push(pick(SVC[key].o));
+ var sel=Object.keys(qual).filter(function(k){return qual[k]});
+ if(!sel.length)sel=["staff","fast"];
+ sel.slice(0,3).forEach(function(k){parts.push(pick(QUAL[k].s))});
+ parts.push(pick(END));
+ document.getElementById("txt").value=parts.join(" ");
+}
+function setMsg(t){document.getElementById("msg").textContent=t}
+document.getElementById("again").onclick=gen;
+document.getElementById("go").onclick=function(){
+ var ta=document.getElementById("txt");
+ var done=function(){setMsg("Copied! Opening Google. Paste and tap Post.");setTimeout(function(){window.location.href=LINK},700)};
+ var fallback=function(){
+  try{ta.focus();ta.select();ta.setSelectionRange(0,99999);document.execCommand("copy");done()}
+  catch(e){setMsg("Please copy the text above, then open Google.");window.location.href=LINK}
+ };
+ try{
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(done,fallback)}
+  else{fallback()}
+ }catch(e){fallback()}
+};
+chips("svc",SVC,false);chips("qual",QUAL,true);gen();
+</script>
+</body>
+</html>

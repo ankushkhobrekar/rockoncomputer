@@ -1,1046 +1,136 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090f20">
-<meta name="description" content="Rock On Enterprises - Computer, Laptop, Printer Sales, Repair and Accessories. Upgrade Your Technology.">
-<title>Rock On Enterprises | Diwali Dhamaka 2026</title>
-
+<meta charset="utf-8">
+<title>Rock On Enterprises | Laptop, Computer & Printer Sales and Repair</title>
+<meta name="claude:search" content="Festival-themed website for Rock On Enterprises, a laptop, computer and printer shop in Bhandup, Mumbai. The theme changes automatically by date for Diwali, Holi, New Year, Christmas, Ganesh Chaturthi and Independence Day, each with its own colors, falling decorations, greeting and special offers, with links to WhatsApp, Instagram, maps and Google reviews.">
+<meta name="description" content="Rock On Enterprises - Computer, Laptop, Printer Sales, Repair and Accessories in Mumbai. Festival offers.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root {
-  --bg: #080e1c;
-  --panel: #111c32;
-  --panel2: #172641;
-  --gold: #ffc65b;
-  --gold2: #e8a52f;
-  --white: #ffffff;
-  --muted: #bac6d9;
-  --blue: #3478ed;
-  --green: #18b65b;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-  scroll-behavior: smooth;
-}
-
-body {
-  background:
-    radial-gradient(ellipse at 50% 0%, #243c69 0%, transparent 45%),
-    var(--bg);
-  color: var(--white);
-  font-family: system-ui, Arial, sans-serif;
-  overflow-x: hidden;
-}
-
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-
-.container {
-  width: min(100% - 30px, 1080px);
-  margin: auto;
-}
-
-/* PARTICLES */
-
-.particles {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  overflow: hidden;
-  z-index: 0;
-}
-
-.particle {
-  position: absolute;
-  bottom: -20px;
-  width: 4px;
-  height: 4px;
-  border-radius: 50%;
-  background: var(--gold);
-  box-shadow: 0 0 12px 3px #ffc65b88;
-  animation: floatUp linear infinite;
-  opacity: 0;
-}
-
-@keyframes floatUp {
-  0% {
-    transform: translateY(0) scale(.5);
-    opacity: 0;
-  }
-  15% { opacity: .8; }
-  85% { opacity: .6; }
-  100% {
-    transform: translateY(-110vh) scale(1.5);
-    opacity: 0;
-  }
-}
-
-/* ANNOUNCEMENT */
-
-.announcement {
-  position: relative;
-  z-index: 2;
-  text-align: center;
-  padding: 12px;
-  background: linear-gradient(90deg, #352518, #513819, #352518);
-  color: #ffe4a1;
-  border-bottom: 1px solid #b8893e66;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-
-/* HEADER */
-
-header {
-  position: relative;
-  z-index: 2;
-  padding: 22px 0;
-}
-
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-}
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  color: white;
-}
-
-.logo {
-  width: 52px;
-  height: 52px;
-  display: grid;
-  place-items: center;
-  border-radius: 14px;
-  background: linear-gradient(135deg, #ffe18b, #d9941e);
-  color: #121827;
-  font-size: 22px;
-  font-weight: 1000;
-  letter-spacing: -2px;
-  box-shadow: 0 0 22px #ffc65b44;
-}
-
-.brand-name {
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: -.5px;
-}
-
-.brand-name small {
-  display: block;
-  color: var(--muted);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: 1.5px;
-  margin-top: 2px;
-}
-
-.nav-badge {
-  padding: 9px 13px;
-  border-radius: 30px;
-  background: #3d2926;
-  color: #ffb36e;
-  font-size: 11px;
-  font-weight: 850;
-  white-space: nowrap;
-}
-
-/* HERO */
-
-.hero {
-  position: relative;
-  z-index: 1;
-  overflow: hidden;
-  margin: 12px auto 45px;
-  padding: 30px;
-  border: 1px solid #3b5277;
-  border-radius: 28px;
-  background:
-    radial-gradient(ellipse at 50% 0%, #294c7d 0%, transparent 55%),
-    linear-gradient(145deg, #152847, #0d172a);
-  box-shadow: 0 25px 75px #0008;
-  text-align: center;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(115deg, transparent 25%, #ffffff0c 50%, transparent 75%);
-  transform: translateX(-120%);
-  animation: shine 7s infinite;
-  pointer-events: none;
-}
-
-@keyframes shine {
-  0%, 65% { transform: translateX(-120%); }
-  100% { transform: translateX(120%); }
-}
-
-.hero-art {
-  position: relative;
-  min-height: 245px;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
-  gap: 15px;
-  border: 1px solid #4a6797;
-  border-radius: 19px;
-  background:
-    radial-gradient(circle at center, #34578d 0%, transparent 48%),
-    linear-gradient(135deg, #193c70, #081a38);
-
-    .hero-art img {
-    width: 100%;
-    max-width: 600px;
-    height: auto;
-    display: block;
-    margin: auto;
-    border-radius: 16px;
-    object-fit: cover;
-}
-}
-
-.hero-art::before {
-  content: "";
-  position: absolute;
-  left: -8px;
-  top: 20px;
-  font-size: 145px;
-  color: #e7bf75;
-  opacity: .38;
-  animation: rotate 35s linear infinite;
-}
-
-.hero-art::after {
-  content: "";
-  position: absolute;
-  right: -8px;
-  bottom: 0;
-  font-size: 125px;
-  color: #e7bf75;
-  opacity: .24;
-  animation: rotate 40s linear infinite reverse;
-}
-
-@keyframes rotate {
-  to { transform: rotate(360deg); }
-}
-
-.art-top {
-  z-index: 1;
-  color: #ffdf9d;
-  font-size: 11px;
-  letter-spacing: 3px;
-  font-weight: 800;
-}
-
-.diya-row {
-  z-index: 1;
-  display: flex;
-  gap: 24px;
-  align-items: center;
-  font-size: 55px;
-}
-
-.diya {
-  display: inline-block;
-  filter: drop-shadow(0 0 14px #ffbd4e);
-  animation: flame 1.3s ease-in-out infinite alternate;
-}
-
-.diya:nth-child(2) {
-  animation-delay: .5s;
-}
-
-@keyframes flame {
-  from { transform: scale(1) rotate(-3deg); }
-  to {
-    transform: scale(1.08) rotate(3deg);
-    filter: drop-shadow(0 0 24px #ffcc5b);
-  }
-}
-
-.art-flowers {
-  z-index: 1;
-  font-size: 25px;
-  letter-spacing: 7px;
-}
-
-.hero-tag {
-  display: inline-block;
-  margin-top: 25px;
-  color: var(--gold);
-  font-size: clamp(28px, 5vw, 48px);
-  font-weight: 950;
-  text-shadow: 0 0 25px #ffc65b55;
-  animation: titleGlow 3s infinite alternate;
-}
-
-@keyframes titleGlow {
-  from { text-shadow: 0 0 8px #ffc65b33; }
-  to { text-shadow: 0 0 25px #ffc65b99; }
-}
-
-.hero h1 {
-  margin-top: 20px;
-  font-size: clamp(26px, 5vw, 42px);
-  line-height: 1.2;
-}
-
-.hero-description {
-  max-width: 620px;
-  margin: 17px auto 25px;
-  color: #d2ddec;
-  font-size: 16px;
-  line-height: 1.8;
-}
-
-.primary-btn {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  padding: 18px 28px;
-  min-width: min(100%, 300px);
-  border-radius: 14px;
-  background: linear-gradient(110deg, #d9921d, #ffd16a);
-  color: #211707;
-  font-size: 15px;
-  font-weight: 950;
-  text-decoration: none;
-  box-shadow: 0 8px 28px #d9921d44;
-  transition: .25s;
-}
-
-.primary-btn:hover {
-  transform: translateY(-4px) scale(1.02);
-  box-shadow: 0 12px 35px #ffc65b77;
-}
-
-.hero-greeting {
-  margin-top: 23px;
-  color: var(--gold-light, #ffdb91);
-  font-size: 17px;
-  font-weight: 700;
-}
-
-/* SECTIONS */
-
-.section {
-  position: relative;
-  z-index: 1;
-  margin: 55px auto;
-}
-
-.section-heading {
-  margin-bottom: 10px;
-  color: var(--gold);
-  text-align: center;
-  font-size: clamp(24px, 4vw, 32px);
-}
-
-.section-subtitle {
-  color: var(--muted);
-  text-align: center;
-  margin-bottom: 28px;
-  font-size: 14px;
-}
-
-/* OFFER CARDS */
-
-.offer-grid,
-.service-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-.card {
-  padding: 23px;
-  border: 1px solid #314565;
-  border-radius: 19px;
-  background: linear-gradient(145deg, #182945, #101a2d);
-  box-shadow: 0 12px 30px #0003;
-  transition: transform .25s, border-color .25s;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  border-color: #d9a744;
-}
-
-.card-icon {
-  font-size: 34px;
-  margin-bottom: 12px;
-}
-
-.card h3 {
-  color: #ffdb91;
-  font-size: 17px;
-  margin-bottom: 8px;
-}
-
-.card p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-/* SERVICES */
-
-.service-grid .card {
-  text-align: center;
-}
-
-.service-grid .card-icon {
-  font-size: 36px;
-}
-
-/* LINKS */
-
-.links {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 13px;
-}
-
-.link-btn {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  padding: 17px;
-  border-radius: 15px;
-  text-decoration: none;
-  color: white;
-  font-weight: 800;
-  transition: .25s;
-}
-
-.link-btn:hover {
-  transform: translateY(-4px);
-  filter: brightness(1.12);
-}
-
-.link-icon {
-  font-size: 26px;
-}
-
-.link-text {
-  flex: 1;
-  font-size: 13px;
-}
-
-.link-text small {
-  display: block;
-  font-weight: 500;
-  font-size: 11px;
-  opacity: .85;
-  margin-top: 3px;
-}
-
-.wa { background: #159e51; }
-.group { background: #087c70; }
-.ig { background: linear-gradient(120deg, #833ab4, #e1306c, #f77737); }
-.maps { background: #2167ce; }
-.review {
-  background: linear-gradient(110deg, #d39127, #f4bd54);
-  color: #201605;
-}
-
-/* REVIEW */
-
-.review-box {
-  max-width: 650px;
-  margin: auto;
-  padding: 30px 22px;
-  border: 1px solid #947039;
-  border-radius: 22px;
-  background: linear-gradient(145deg, #29233b, #13233a);
-  text-align: center;
-}
-
-.stars {
-  margin: 15px 0;
-  color: var(--gold);
-  font-size: 27px;
-  letter-spacing: 4px;
-}
-
-.review-box p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* FOOTER */
-
-footer {
-  position: relative;
-  z-index: 1;
-  margin-top: 60px;
-  padding: 35px 15px;
-  border-top: 1px solid #34445e;
-  text-align: center;
-  color: #aab7cb;
-  font-size: 12px;
-  line-height: 2;
-}
-
-.footer-logo {
-  font-size: 31px;
-  margin-bottom: 8px;
-}
-
-.footer-name {
-  color: var(--gold);
-  font-size: 16px;
-  font-weight: 900;
-}
-
-/* FLOATING WHATSAPP */
-
-.floating-wa {
-  position: fixed;
-  z-index: 10;
-  right: 20px;
-  bottom: 22px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: #20b85a;
-  color: white;
-  font-size: 28px;
-  text-decoration: none;
-  box-shadow: 0 5px 25px #20b85a66;
-  animation: waPulse 2s infinite;
-}
-
-@keyframes waPulse {
-  0%, 100% { box-shadow: 0 5px 20px #20b85a55; }
-  50% { box-shadow: 0 5px 30px #20b85aaa; }
-}
-
-/* SCROLL REVEAL */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity .7s ease, transform .7s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* MOBILE */
-
-@media (max-width: 600px) {
-  .hero {
-    padding: 17px;
-    border-radius: 23px;
-  }
-
-  .hero-art {
-    min-height: 195px;
-  }
-
-  .offer-grid,
-  .service-grid,
-  .links {
-    grid-template-columns: 1fr;
-  }
-
-  .card {
-    padding: 20px;
-  }
-
-  .brand-name {
-    font-size: 16px;
-  }
-
-  .nav-badge {
-    font-size: 10px;
-    padding: 8px;
-  }
-
-  .section {
-    margin: 42px auto;
-  }
-
-  .primary-btn {
-    width: 100%;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-/* Discount Popup */
-.discount-popup {
-    display: none;
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    background: rgba(0, 0, 0, 0.82);
-    backdrop-filter: blur(6px);
-    justify-content: center;
-    align-items: center;
-    padding: 15px;
-}
-
-.discount-popup.show {
-    display: flex;
-}
-
-.discount-popup-content {
-    position: relative;
-    max-width: 480px;
-    width: 100%;
-    max-height: 88vh;
-    animation: popupZoom 0.35s ease;
-}
-
-.discount-popup-content img {
-    display: block;
-    width: 100%;
-    max-height: 88vh;
-    object-fit: contain;
-    border-radius: 12px;
-}
-
-.discount-close {
-    position: absolute;
-    top: -13px;
-    right: -13px;
-    width: 38px;
-    height: 38px;
-    border: none;
-    border-radius: 50%;
-    background: #ffffff;
-    color: #111;
-    font-size: 25px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 3px 12px #0008;
-}
-
-@keyframes popupZoom {
-    from {
-        opacity: 0;
-        transform: scale(0.85);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
-}
-
-
+:root{--bg:#0a0a1f;--bg2:#1a1040;--text:#fff;--muted:#c4c0e0;--a:#ffd700;--b:#7c4dff;--card:rgba(255,255,255,.08);--line:rgba(255,255,255,.2);--on:#1a1200;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--text);background:linear-gradient(160deg,var(--bg),var(--bg2)) fixed;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden;transition:background .4s}
+a{color:inherit;text-decoration:none}h1,h2,h3{margin:0}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
+.bar{background:linear-gradient(90deg,var(--a),var(--b));color:var(--on);font-weight:700;text-align:center;padding:9px 12px;font-size:.92rem;position:relative;z-index:3}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:800;font-size:1.2rem}.logo span{color:var(--a)}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;background:linear-gradient(90deg,var(--a),var(--b));color:var(--on);border:0;cursor:pointer;font-size:1rem}
+.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+.sw{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.sw button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 14px;font-size:.9rem;cursor:pointer}
+.sw button.on{background:var(--a);color:var(--on);border-color:var(--a);font-weight:700}
+.hero{padding:30px 0 34px}
+.greet{display:inline-block;color:var(--a);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:.85rem}
+h1{font-size:clamp(2.3rem,9vw,4.4rem);line-height:1.05;margin:12px 0;letter-spacing:-1px}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:540px;font-size:1.05rem;margin:0 0 24px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.ob{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;padding-bottom:20px}
+.offer{border-radius:24px;padding:26px;border:2px solid var(--a);background:var(--card);backdrop-filter:blur(6px)}
+.offer small{color:var(--a);font-weight:700;letter-spacing:1px}
+.offer h2{font-size:2.6rem;line-height:1;margin:8px 0}
+.offer p{margin:0 0 16px;color:var(--muted)}
+.offer .btn{padding:10px 18px}
+section{padding:34px 0}
+h2.t{font-size:clamp(1.6rem,5.5vw,2.3rem);margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card .ic{font-size:1.6rem}.card h3{font-size:1.1rem;margin:8px 0 4px}.card p{margin:0;color:var(--muted);font-size:.93rem}
+a.card:hover{border-color:var(--a)}
+.review{text-align:center;border:1px solid var(--line);background:var(--card);border-radius:24px;padding:34px 20px}
+.review .s{color:#fbbf24;font-size:1.5rem;letter-spacing:4px}.review p{color:var(--muted);margin:6px 0 18px}
+footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.88rem;position:relative;z-index:2}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 4px 18px rgba(0,0,0,.35);z-index:5}
+#fall{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+#fall i{position:absolute;top:-40px;font-style:normal;animation:f linear infinite}
+@keyframes f{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#fall{display:none}}
 </style>
 </head>
-
 <body>
-
-<!-- BACKGROUND PARTICLES -->
-
-<div class="particles" id="particles" aria-hidden="true"></div>
-
-<div class="announcement">
-  🪔 DIWALI DHAMAKA 2026 · FESTIVE CELEBRATION 🪔
+<div class="bar" id="bar"></div>
+<div id="fall"></div>
+<div class="wrap">
+<nav><a class="logo" href="#top">ROCK <span>ON</span></a><a class="btn alt" href="https://wa.me/919773571186">Chat</a></nav>
+<div class="hero" id="top">
+<span class="greet" id="greet"></span>
+<h1 id="h1"></h1>
+<p>Laptop and PC repair, upgrades, new systems, printers and accessories at Rock On Enterprises, Bhandup, Mumbai.</p>
+<div class="cta"><a class="btn" href="https://wa.me/919773571186">Get a free checkup</a><a class="btn alt" href="#services">Services</a></div>
+</div>
+<div class="ob" id="ob"></div>
 </div>
 
-<div class="container">
-
-<!-- HEADER -->
-
-<header>
-  <div class="navbar">
-
-    <a href="#" class="brand">
-      <div class="logo">RO</div>
-      <div class="brand-name">
-        ROCK ON
-        <small>ENTERPRISES</small>
-      </div>
-    </a>
-
-    <span class="nav-badge">✨ DIWALI 2026</span>
-
-  </div>
-</header>
-
-<!-- HERO -->
-
-<section class="hero">
-
-  <div class="hero-art">
-    <div class="hero-art">
-    <img
-        src="IMAGE/diwali-banner.png"
-        alt="Happy Diwali - Rock On Enterprises"
-    >
-</div>
-
-  <div class="hero-tag">✨ Diwali Dhamaka ✨</div>
-
-  <h1>Upgrade Your Technology!</h1>
-
-  <p class="hero-description">
-    Celebrate this Diwali with exciting offers on
-    computers, laptops, printers and accessories.
-    Give your technology a festive upgrade!
-  </p>
-
-  <a href="#offers" class="primary-btn">
-    🎁 EXPLORE FESTIVE OFFERS
-  </a>
-
-  <p class="hero-greeting">
-    Happy Diwali from Rock On Enterprises 🪔
-  </p>
-
-</section>
-
-<!-- OFFERS -->
-
-<section class="section reveal" id="offers">
-
-  <h2 class="section-heading">🎁 Diwali Special Offers</h2>
-
-  <p class="section-subtitle">
-    Celebrate the festival with special benefits.
-  </p>
-
-  <div class="offer-grid">
-
-    <article class="card">
-      <div class="card-icon">🎉</div>
-      <h3>10% OFF</h3>
-      <p>On selected repair service charges.</p>
-    </article>
-
-    <article class="card">
-      <div class="card-icon">🎁</div>
-      <h3>free laptop checkup</h3>
-      <p>No diagnostic charge</p>
-    </article>
-
-    <article class="card">
-      <div class="card-icon">💻</div>
-      <h3>Laptop Deals</h3>
-      <p>Explore computers and laptops for work, study and everyday use.</p>
-    </article>
-
-    <article class="card">
-      <div class="card-icon">⚡</div>
-      <h3>Laptop/PC Upgrades</h3>
-      <p>RAM, SSD, HDD and other computer upgrades.</p>
-    </article>
-
-  </div>
-
-</section>
-
-<!-- SERVICES -->
-
-<section class="section reveal">
-
-  <h2 class="section-heading">Our Services</h2>
-
-  <p class="section-subtitle">
-    Your trusted computer and laptop solution.
-  </p>
-
-  <div class="service-grid">
-
-    <article class="card">
-      <div class="card-icon">💻</div>
-      <h3>Laptop & PC</h3>
-      <p>Sales, upgrades and repair services.</p>
-    </article>
-
-    <article class="card">
-      <div class="card-icon">🖨️</div>
-      <h3>Printers</h3>
-      <p>Printer sales and support.</p>
-    </article>
-
-    <article class="card">
-      <div class="card-icon">🔧</div>
-      <h3>Repairing</h3>
-      <p>Computer and laptop troubleshooting.</p>
-    </article>
-
-    <article class="card">
-      <div class="card-icon">⌨️</div>
-      <h3>Accessories</h3>
-      <p>Keyboard, mouse, RAM, SSD and more.</p>
-    </article>
-
-  </div>
-
-</section>
-
-<!-- CONNECT -->
-
-<section class="section reveal">
-
-  <h2 class="section-heading">Connect With Us</h2>
-
-  <p class="section-subtitle">
-    Stay connected with Rock On Enterprises.
-  </p>
-
-  <div class="links">
-
-    <a class="link-btn wa"
-       href="https://wa.me/919773571186"
-       target="_blank"
-       rel="noopener noreferrer">
-      <span class="link-icon">💬</span>
-      <span class="link-text">
-        WhatsApp
-        <small>Chat with us</small>
-      </span>
-      ↗
-    </a>
-
-    <a class="link-btn group"
-       href="https://chat.whatsapp.com/DeSb3kxghejLJAHGg00PBo"
-       target="_blank"
-       rel="noopener noreferrer">
-      <span class="link-icon">👥</span>
-      <span class="link-text">
-        WhatsApp Group
-        <small>Join our community</small>
-      </span>
-      ↗
-    </a>
-
-    <a class="link-btn ig"
-       href="https://www.instagram.com/rockonenterprises/"
-       target="_blank"
-       rel="noopener noreferrer">
-      <span class="link-icon">📸</span>
-      <span class="link-text">
-        Instagram
-        <small>Follow our updates</small>
-      </span>
-      ↗
-    </a>
-
-    <a class="link-btn maps"
-       href="https://www.google.com/maps/place/Rock+on+enterprises/@19.1321875,72.9357938,19z/data=!3m1!4b1!4m6!3m5!1s0x3be7c757a9949da1:0x81de661c48e68c6e!8m2!3d19.1321875!4d72.9364375!16s%2Fg%2F11j0gct8_p?entry=ttu"
-       target="_blank"
-       rel="noopener noreferrer">
-      <span class="link-icon">📍</span>
-      <span class="link-text">
-        Visit Our Shop
-        <small>Get directions</small>
-      </span>
-      ↗
-    </a>
-
-  </div>
-
-</section>
-
-<!-- GOOGLE REVIEW -->
-
-<section class="section reveal" id="reviews">
-
-  <div class="review-box">
-
-    <div class="card-icon">⭐</div>
-
-    <h2 class="section-heading">Share Your Experience</h2>
-
-    <p>
-      Thank you for choosing Rock On Enterprises!
-      Your honest feedback helps us improve our
-      computer, laptop, printer and repair services.
-    </p>
-
-    <div class="stars" aria-hidden="true">
-      ★ ★ ★ ★ ★
-    </div>
-
-    <p>Had a good experience? We'd love to hear from you.</p>
-
-    <a class="link-btn review"
-       href="https://g.page/r/CW6M5kgcZt6BEBE/review"
-       target="_blank"
-       rel="noopener noreferrer">
-      <span class="link-icon">⭐</span>
-      <span class="link-text">
-        Write a Google Review
-        <small>Share your honest feedback</small>
-      </span>
-      ↗
-    </a>
-
-  </div>
-
-</section>
-
-</div>
-
-<!-- FOOTER -->
-
-<footer>
-
-  <div class="footer-logo">🪔</div>
-
-  <div class="footer-name">ROCK ON ENTERPRISES</div>
-
-  <p>
-    Computer & Laptop Sales and Services
-  </p>
-
-  <p>
-    Upgrade Your Technology. Light Up Your World. ✨
-  </p>
-
-  <p>
-    Wishing you and your family a Happy Diwali!
-  </p>
-
-  <p>
-    © 2026 Rock On Enterprises. All rights reserved.
-  </p>
-
-</footer>
-
-<!-- FLOATING WHATSAPP -->
-
-<a class="floating-wa"
-   href="https://wa.me/919773571186"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Chat with Rock On Enterprises on WhatsApp">
-  💬
-</a>
+<section id="services"><div class="wrap">
+<h2 class="t">Services</h2>
+<div class="grid">
+<div class="card"><div class="ic">🔧</div><h3>Repair</h3><p>Laptop and PC troubleshooting, screens, keyboards, batteries.</p></div>
+<div class="card"><div class="ic">⚡</div><h3>Upgrades</h3><p>RAM, SSD and HDD upgrades for speed.</p></div>
+<div class="card"><div class="ic">💻</div><h3>Laptops & PCs</h3><p>Sales for work, study and everyday use.</p></div>
+<div class="card"><div class="ic">🖨️</div><h3>Printers</h3><p>Sales, setup and support.</p></div>
+<div class="card"><div class="ic">⌨️</div><h3>Accessories</h3><p>Keyboards, mice, chargers and more.</p></div>
+</div></div></section>
+
+<section><div class="wrap">
+<h2 class="t">Connect</h2>
+<div class="grid">
+<a class="card" href="https://wa.me/919773571186"><div class="ic">💬</div><h3>WhatsApp</h3><p>Chat with us</p></a>
+<a class="card" href="https://www.google.com/maps/place/Rock+on+enterprises/@19.1321875,72.9357938,19z/data=!3m1!4b1!4m6!3m5!1s0x3be7c757a9949da1:0x81de661c48e68c6e!8m2!3d19.1321875!4d72.9364375!16s%2Fg%2F11j0gct8_p?entry=ttu"><div class="ic">📍</div><h3>Visit shop</h3><p>Get directions</p></a>
+<a class="card" href="https://www.instagram.com/rockonenterprises/"><div class="ic">📸</div><h3>Instagram</h3><p>Follow updates</p></a>
+<a class="card" href="https://chat.whatsapp.com/DeSb3kxghejLJAHGg00PBo"><div class="ic">👥</div><h3>Community</h3><p>Join WhatsApp group</p></a>
+</div></div></section>
+
+<section><div class="wrap"><div class="review">
+<div class="s">★★★★★</div>
+<h2 class="t" style="margin-bottom:6px">Had a good experience?</h2>
+<p>Your Google review helps others find us.</p>
+<a class="btn" href="reviewpage.html">Write a review</a>
+</div></div></section>
+
+<footer>© 2026 Rock On Enterprises · Computer & Laptop Sales and Services</footer>
+<a class="wa" href="https://wa.me/919773571186" aria-label="WhatsApp">💬</a>
 
 <script>
-/* CREATE LIGHTWEIGHT FLOATING PARTICLES */
+// ===== EDIT HERE: offers per festival, festival dates inside auto(). Set PREVIEW to a theme name to test =====
+// Theme names: regular, diwali, holi, newyear, christmas, ganesh, india
+var PREVIEW="";
+var T={
+regular:{n:"Regular",bg:"#0b1220",bg2:"#16264a",text:"#eaf0ff",muted:"#9fb0d0",a:"#3d8bff",b:"#22d3a6",on:"#06101f",card:"rgba(255,255,255,.07)",line:"rgba(255,255,255,.2)",fx:["💻","⚡"],greet:"Welcome to Rock On",h1:"Upgrade your <span>technology.</span>",bar:"🔥 SPECIAL OFFER: 10% OFF repairs + FREE laptop checkup",o:[["SPECIAL OFFER","10% OFF","On repair service charges."],["NO DIAGNOSTIC CHARGE","FREE","Laptop checkup. Know what's wrong before you pay."]]},
+diwali:{n:"🪔 Diwali",bg:"#1a0a00",bg2:"#3a1500",text:"#fff4e0",muted:"#e8cfae",a:"#ffb300",b:"#ff6d00",on:"#2a1400",card:"rgba(255,179,0,.1)",line:"rgba(255,179,0,.35)",fx:["🪔","✨","🎇","🪔"],greet:"Happy Diwali",h1:"Light up your <span>tech</span> this Diwali.",bar:"🪔 DIWALI DHAMAKA: 10% OFF repairs + FREE laptop checkup",o:[["DIWALI DHAMAKA","10% OFF","On repair service charges this Diwali."],["FESTIVE DEAL","SPECIAL","Festive prices on laptops, printers and accessories."]]},
+holi:{n:"🎨 Holi",bg:"#fff7fd",bg2:"#e9fbff",text:"#2a1740",muted:"#6b5a85",a:"#e91e8c",b:"#00b8d9",on:"#ffffff",card:"rgba(255,255,255,.75)",line:"rgba(233,30,140,.3)",fx:["🎨","💥","🌈","🎈"],greet:"Happy Holi",h1:"Add color to your <span>laptop</span> life.",bar:"🎨 HOLI SPECIAL: 10% OFF repairs + FREE laptop checkup",o:[["HOLI SPECIAL","10% OFF","On repair service charges, colorfully."],["RANG BARSE","FREE","Laptop checkup. Keep your device safe from colors and dust."]]},
+newyear:{n:"🎉 New Year",bg:"#0a0a1f",bg2:"#1d1048",text:"#ffffff",muted:"#c4c0e0",a:"#ffd700",b:"#7c4dff",on:"#1a1200",card:"rgba(255,255,255,.08)",line:"rgba(255,215,0,.3)",fx:["🎉","✨","🥂","🎊"],greet:"Happy New Year 2027",h1:"New year, new <span>upgrade.</span>",bar:"🎉 NEW YEAR OFFER: 10% OFF repairs + FREE laptop checkup",o:[["NEW YEAR OFFER","10% OFF","Start 2027 with a faster, fixed laptop."],["NEW YEAR UPGRADE","FREE","Laptop checkup. Find out if RAM or SSD can make it fast again."]]},
+christmas:{n:"🎄 Christmas",bg:"#0b2a1a",bg2:"#16413a",text:"#f4fff6",muted:"#bfe3cc",a:"#ff4d4d",b:"#3ddc84",on:"#ffffff",card:"rgba(255,255,255,.08)",line:"rgba(255,255,255,.25)",fx:["❄️","🎄","⭐","❄️"],greet:"Merry Christmas",h1:"Gift the joy of a <span>fast laptop.</span>",bar:"🎄 CHRISTMAS OFFER: 10% OFF repairs + FREE laptop checkup",o:[["CHRISTMAS OFFER","10% OFF","On repair service charges."],["GIFT IDEAS","SPECIAL","Accessories and pen drives that make perfect gifts."]]},
+ganesh:{n:"🌺 Ganesh Chaturthi",bg:"#fff3e0",bg2:"#ffe0b2",text:"#4a1d00",muted:"#7a4a20",a:"#ff7a00",b:"#c62828",on:"#ffffff",card:"rgba(255,255,255,.7)",line:"rgba(255,122,0,.4)",fx:["🌺","🙏","🌼","🌺"],greet:"Ganpati Bappa Morya",h1:"Blessings for a <span>smooth</span> start.",bar:"🌺 GANESH CHATURTHI: 10% OFF repairs + FREE laptop checkup",o:[["GANPATI OFFER","10% OFF","On repair service charges."],["SHUBH ARAMBH","FREE","Laptop checkup before you start something new."]]},
+india:{n:"🇮🇳 Independence Day",bg:"#ffffff",bg2:"#eaf7ea",text:"#0b1f4d",muted:"#4a5a80",a:"#ff9933",b:"#138808",on:"#ffffff",card:"rgba(255,255,255,.85)",line:"rgba(11,31,77,.2)",fx:["🇮🇳","🎈","✨","🇮🇳"],greet:"Happy Independence Day",h1:"Freedom from <span>slow laptops.</span>",bar:"🇮🇳 INDEPENDENCE DAY: 10% OFF repairs + FREE laptop checkup",o:[["15 AUGUST OFFER","10% OFF","On repair service charges."],["AZAADI SALE","SPECIAL","Special prices on accessories and printers."]]}
+};
+function wa(t){return "https://wa.me/919773571186?text="+encodeURIComponent("Hi, I want the "+t+" offer")}
+function setTheme(k){
+ var t=T[k],r=document.documentElement.style;
+ var m={bg:"--bg",bg2:"--bg2",text:"--text",muted:"--muted",a:"--a",b:"--b",on:"--on",card:"--card",line:"--line"};
+ for(var p in m)r.setProperty(m[p],t[p]);
+ document.getElementById("greet").textContent=t.greet;
+ document.getElementById("h1").innerHTML=t.h1;
+ document.getElementById("bar").textContent=t.bar;
+ document.getElementById("ob").innerHTML=t.o.map(function(o){return '<div class="offer"><small>'+o[0]+'</small><h2>'+o[1]+'</h2><p>'+o[2]+'</p><a class="btn" href="'+wa(o[0])+'">Claim offer</a></div>'}).join("");
+ var f=document.getElementById("fall");f.innerHTML="";
+ for(var i=0;i<16;i++){var e=document.createElement("i");e.textContent=t.fx[i%t.fx.length];e.style.left=(i*6.4+Math.random()*4)+"%";e.style.fontSize=(16+Math.random()*16)+"px";e.style.animationDuration=(8+Math.random()*8)+"s";e.style.animationDelay=(-Math.random()*12)+"s";f.appendChild(e)}
 
-const particleArea = document.getElementById("particles");
 
-if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  for (let i = 0; i < 22; i++) {
-    const particle = document.createElement("span");
-    particle.className = "particle";
-
-    particle.style.left = (Math.random() * 100) + "%";
-    particle.style.animationDuration = (7 + Math.random() * 10) + "s";
-    particle.style.animationDelay = (Math.random() * 12) + "s";
-    particle.style.width = (2 + Math.random() * 4) + "px";
-    particle.style.height = particle.style.width;
-
-    particleArea.appendChild(particle);
-  }
+}
+// Festival windows (start-end, inclusive). Moving festivals have full dates; fixed ones repeat every year (MM-DD).
+var MOVING=[["holi","2026-02-25","2026-03-06"],["india","2026-08-08","2026-08-16"],["ganesh","2026-09-07","2026-09-25"],["diwali","2026-10-28","2026-11-12"],["holi","2027-03-14","2027-03-24"],["ganesh","2027-08-28","2027-09-14"],["diwali","2027-10-20","2027-11-03"]];
+var FIXED=[["india","08-08","08-16"],["christmas","12-05","12-25"],["newyear","12-26","12-31"],["newyear","01-01","01-06"]];
+function auto(){
+ if(PREVIEW&&T[PREVIEW])return PREVIEW;
+ var d=new Date(),p=function(n){return (n<10?"0":"")+n},md=p(d.getMonth()+1)+"-"+p(d.getDate()),full=d.getFullYear()+"-"+md,i;
+ for(i=0;i<MOVING.length;i++)if(full>=MOVING[i][1]&&full<=MOVING[i][2])return MOVING[i][0];
+ for(i=0;i<FIXED.length;i++)if(md>=FIXED[i][1]&&md<=FIXED[i][2])return FIXED[i][0];
+ return "regular";
 }
 
-/* SCROLL REVEAL */
-
-const revealItems = document.querySelectorAll(".reveal");
-
-if ("IntersectionObserver" in window &&
-    !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-
-  const observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        obs.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
-
-  revealItems.forEach(item => observer.observe(item));
-
-} else {
-  revealItems.forEach(item => item.classList.add("visible"));
-}
+setTheme(auto());
 </script>
-
-<div class="discount-popup" id="discountPopup">
-
-    <div class="discount-popup-content">
-
-        <button class="discount-close"
-                id="closeDiscount"
-                aria-label="Close popup">
-            &times;
-        </button>
-
-        <img
-            src="IMAGE/diwali-offer.png"
-            alt="Rock On Enterprises Diwali Special Offers"
-        >
-
-    </div>
-</div>
-
-<script>
-const popup = document.getElementById("discountPopup");
-const closeBtn = document.getElementById("closeDiscount");
-
-if (!sessionStorage.getItem("discountPopupClosed")) {
-    setTimeout(() => {
-        popup.classList.add("show");
-    }, 800);
-}
-
-function closePopup() {
-    popup.classList.remove("show");
-    sessionStorage.setItem("discountPopupClosed", "true");
-}
-
-closeBtn.addEventListener("click", closePopup);
-
-popup.addEventListener("click", function(e) {
-    if (e.target === popup) {
-        closePopup();
-    }
-});
-
-document.addEventListener("keydown", function(e) {
-    if (e.key === "Escape") {
-        closePopup();
-    }
-});
-</script>
-
 </body>
 </html>
